@@ -1,0 +1,230 @@
+.nav {
+  border-bottom: solid 1px $light;
+  min-height: 60px;
+  background: transparent;
+  font-size: $fs-14;
+  font-family: $bodyfont;
+  font-weight: $fw-400;
+  z-index: $zindex-sticky;
+  position: fixed !important;
+  padding-left: 20px;
+  padding-right: 20px;
+
+  &__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .brand {
+    display: block;
+    position: relative;
+    width: 170px;
+    padding: 20px 0;
+
+    img {
+      width: 100%;
+    }
+  }
+
+
+  .menu {
+    li {
+      a {
+        display: block;
+        //padding: 20px 0 10px 0;
+        margin-left: 15px;
+        margin-right: 15px;
+        text-decoration: none;
+        color: #fff;
+        text-transform: capitalize;
+        border-bottom: 1px solid transparent;
+        font-size: 18px;
+        font-weight: 500;
+
+        &:hover {
+          color: $primary;
+        }
+      }
+
+      a::before{
+        content: none!important;
+        float:left;
+      }
+
+      .router-link-active {
+        color: $primary !important;
+        border-bottom: 1px solid $primary;
+      }
+    }
+  }
+}
+
+.is-home {
+  background-color: rgba(0, 0, 0, 0.9) !important;
+}
+
+
+.core-nav {
+  &.nav-core-sticky {
+    //position: sticky !important;
+    top: 0 !important;
+
+    &.is-scrolled {
+      background-color: rgba(0, 0, 0, 0.9) !important;
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .core-nav .wrap-core-nav-list .core-nav-list {
+    background-color: rgba(0, 0, 0, 0.9) !important;
+  }
+  .core-nav {
+
+    .wrap-core-nav-list {
+      overflow-y: auto;
+      overflow-x: hidden;
+      display: none;
+      transition: opacity 0.2s ease-in-out;
+    }
+
+    &.open-responsive.open-dropdown .wrap-core-nav-list {
+      display: block;
+      opacity: 1;
+      top: 4.5rem !important;
+    }
+
+    &.toggling .wrap-core-nav-list {
+      display: block;
+      opacity: 0 !important;
+    }
+  }
+}
+
+/* =========================== */
+nav {
+  &.core-nav {
+    &.nav-core-sticky {
+      background-color: transparent;
+      border-bottom: none;
+    }
+  }
+
+  &.nav-core-sticky {
+    .wrap-core-nav-list, .nav-header {
+      background: transparent;
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  nav {
+    .nav-container {
+      padding-left: 0;
+      padding-right: 0;
+    }
+
+    .nav-header {
+      min-height: 60px;
+
+      .brand {
+        margin: 0 auto 0;
+        float: none;
+        width: 130px;
+        padding: 20px 0px;
+      }
+
+      .toggle-bar {
+        font-size: $fs-18;
+        position: absolute;
+        top: 17px;
+        left: 15px;
+      }
+    }
+
+    .menu {
+      li {
+        a {
+          padding: 10px 15px;
+          border-bottom: solid 1px $light;
+        }
+
+        &:last-child {
+          a {
+            border-bottom: none;
+          }
+        }
+      }
+    }
+
+    &.nav-dark.nav-transparent {
+      .menu {
+        li {
+          a {
+            color: $dark;
+          }
+        }
+
+        > li {
+          &.dropdown, &.megamenu {
+            > a::before {
+              color: $dark;
+            }
+          }
+        }
+      }
+    }
+  }
+  .core-nav .wrap-core-nav-list .core-nav-list li {
+    clear: both;
+  }
+  .top-bar.dualbar {
+    .topbar {
+      padding-bottom: 0;
+    }
+
+    .core-nav.nav-core-sticky {
+      top: 43px;
+    }
+
+    nav .nav-header {
+      min-height: auto;
+    }
+
+    nav .nav-header .toggle-bar {
+      top: 12px;
+    }
+
+    nav .nav-header .brand {
+      margin: 0 auto 0;
+      padding: 10px 0;
+    }
+  }
+}
+
+nav {
+  &.core-nav {
+    &.nav-core-fixed, &.nav-core-sticky {
+      &.dark-overlay {
+        background-color: rgba($dark, 0.4);
+        border-bottom: none;
+      }
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .core-nav .nav-header {
+    z-index: 9;
+  }
+}
+
+.core-nav.nav-core-sticky.is-scrolled[data-v-7c047bc6] {
+  background-color: #ffffffcc !important;
+  box-shadow: 0 1px 10px #999;
+}
+
+.nav-dark.nav-transparent .menu li a {
+  color: #fff !important;
+}

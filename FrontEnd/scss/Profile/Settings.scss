@@ -1,0 +1,11 @@
+// This file can be used in vue <style>, it doesnt contain any styles, just variables and mixins
+// both from bootstrap and from the theme
+
+@use './Element/index.scss' as element;
+$link-decoration: none;
+
+@import '../Bootstrap 5/functions';
+@import '../Bootstrap 5/variables';
+@import '../Bootstrap 5/mixins';
+@import './Theme/Settings';
+

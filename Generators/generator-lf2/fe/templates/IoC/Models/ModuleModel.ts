@@ -1,0 +1,1 @@
+export * from '#Modules/<%= moduleName %>s/Models/<%= modelName %>'

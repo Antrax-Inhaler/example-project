@@ -1,0 +1,61 @@
+{
+  "customSyntax": "postcss-scss",
+  "plugins": ["stylelint-scss"],
+  "rules": {
+    "no-invalid-double-slash-comments": null,
+    "color-no-invalid-hex": true,
+    "declaration-block-no-duplicate-custom-properties": true,
+    "declaration-block-no-duplicate-properties": true,
+    "no-duplicate-at-import-rules": true,
+
+    "comment-no-empty": true,
+
+    "function-linear-gradient-no-nonstandard-direction": true,
+    "media-feature-name-no-unknown": true,
+    "unit-no-unknown": true,
+    "length-zero-no-unit": true,
+
+    "selector-max-id": 3,
+
+    "selector-attribute-quotes": "always",
+
+    "no-descending-specificity": true,
+
+    "scss/at-rule-no-unknown": true,
+
+    "at-rule-empty-line-before": [
+      "always",
+      {
+        "except": ["blockless-after-blockless", "first-nested"],
+        "ignore": ["after-comment"],
+        "ignoreAtRules": ["else"],
+        "severity": "warning",
+        "reportDisables": false,
+        "disableFix": false,
+        "message": ""
+      }
+    ],
+    "import-notation": "string",
+    "scss/at-else-closing-brace-newline-after": "always-last-in-chain",
+    "scss/at-else-closing-brace-space-after": "always-intermediate",
+    "scss/at-else-empty-line-before": "never",
+    "scss/at-else-if-parentheses-space-before": "always",
+    "scss/at-function-parentheses-space-before": "never",
+    "scss/at-function-pattern": [
+      "^(-?[a-z][a-z0-9]*)(-[a-z0-9]+)*$",
+      {
+        "message": "Expected function name to be kebab-case"
+      }
+    ],
+    "scss/at-if-closing-brace-newline-after": "always-last-in-chain",
+    "scss/at-if-closing-brace-space-after": "always-intermediate",
+    "scss/at-mixin-argumentless-call-parentheses": "never",
+    "scss/at-mixin-parentheses-space-before": "never",
+    "scss/at-mixin-pattern": [
+      "^(-?[a-z][a-z0-9]*)(-[a-z0-9]+)*$",
+      {
+        "message": "Expected mixin name to be kebab-case"
+      }
+    ]
+  }
+}

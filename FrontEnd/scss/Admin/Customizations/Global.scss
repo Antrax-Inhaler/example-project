@@ -1,0 +1,8 @@
+.pointer:hover {
+  cursor: pointer;
+}
+
+/// Hide Vue until it loads
+[v-cloak] {
+  display: none !important;
+}

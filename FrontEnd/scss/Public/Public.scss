@@ -1,0 +1,33 @@
+// Google Font - Quicksand
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&display=swap');
+
+//Bootstrap variables
+$font-family-sans-serif: 'Quicksand', sans-serif;
+$table-border-width: 0;
+$link-decoration: none;
+
+// Core files, such as bootstrap
+@import "../Bootstrap 5/bootstrap public";
+
+// Theme files
+@import '../Theme EduAdmin/Public/core.scss';  // do we need this?
+@import '../Theme EduAdmin/Public/style.scss';
+@import '../Theme EduAdmin/Public/color_skin/_theme_primary.scss';
+
+@import '../../node_modules/element-plus/theme-chalk/base.css';
+@import '../../node_modules/element-plus/theme-chalk/display.css';
+@import '../../node_modules/element-plus/theme-chalk/el-select.css';
+@import '../../node_modules/element-plus/theme-chalk/el-input.css';
+
+// Global Customizations
+@import "./Customizations/Public";
+
+// Layout
+@import "../Page/layout.scss";
+
+// Global components, such as menus
+@import "../Global/nav.scss";
+
+// Pages
+@import "../Page/home.scss";
+@import "../Page/plans-and-pricing.scss";

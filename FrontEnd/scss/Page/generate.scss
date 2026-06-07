@@ -1,0 +1,112 @@
+.generate {
+    background: #D5EBEE;
+    // height: 100vh;
+    padding-bottom: 3rem;
+    &__header {
+        position: relative;
+        background-image: url($cdnFolder + '/assets/pages/home/header.jpg');
+        width: 100%;
+        height: 600px;
+        background-position: center center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+
+        h1 {
+            color: #FFF;
+            margin-bottom: 30px;
+            font-size: 70px;
+            font-style: normal;
+            line-height: normal;
+        }
+
+        p {
+            color: #FFF;
+            font-size: 24px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+        }
+
+        &--overlay {
+            position: absolute;
+            width: 150%;
+            height: 300px;
+            bottom: -10rem;
+            left: -3rem;
+            background-color: #d5ebee;
+            filter: blur(41.5px);
+            // background: linear-gradient(rgba(255,0,0,0) 10%, #d5ebee 100%);
+            // background-image: linear-gradient(to bottom, rgba(255,0,0,0)60%, #d5ebee);
+        }
+    }
+
+    &__loading {
+        // display: flex;
+        position: relative;
+        width: 100%;
+        // padding: 10px;
+        background-color: #fff;
+        border-radius: 100px;
+        box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+
+        &--text {
+            position: relative;
+            font-size: 15px;
+            padding-top: 20px;
+        }
+
+        &--progress {
+            margin-bottom: 10px;
+        }
+    }
+    
+
+    &__download {
+        position: relative;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+        background-color: #fff;
+        border-radius: 20px;
+        box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+
+        img {
+            width: 100%;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+    }
+
+    &__form {
+        &--card {
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 20px;
+            height: 100%;
+            box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+            textarea {
+                height: 350px;
+                font-size: 20px;
+                font-weight: 400;
+                line-height: normal;
+                color: #8D7E7E;
+                border: 1px solid transparent;
+            }
+        }
+    }
+
+    &__content {
+        margin-top: -8rem;
+        margin-bottom: 10rem;
+        min-height: 50vh;
+
+        &--history {
+            margin-top: 10rem;
+        }
+    }
+}

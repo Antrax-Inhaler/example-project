@@ -1,0 +1,16 @@
+{
+    "name": "generator-lf2",
+    "version": "0.1.0",
+    "description": "Backend and frontent scaffolding generators for LF2.",
+    "files": [
+        "app",
+        "fe"
+    ],
+    "keywords": [
+        "yeoman-generator"
+    ],
+    "dependencies": {
+        "yeoman-generator": "^1.1.1"
+    },
+    "type": "module"
+}

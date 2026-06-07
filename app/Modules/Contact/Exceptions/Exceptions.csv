@@ -1,0 +1,11 @@
+Error Code - cntc;Error Text;Location
+cntc001;Failed to send contact us message.;ContactInput
+cntc002;Admin user does not exist.;ContactSerivce
+cntc003;;
+cntc004;;
+cntc005;;
+cntc006;;
+cntc007;;
+cntc008;;
+cntc009;;
+cntc010;;

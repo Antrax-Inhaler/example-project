@@ -1,0 +1,19 @@
+Error Code - aut;Error Text;Location
+ath001;Registration failed. Entered data not correct;UserRegistrationInput
+ath002;Verification code is not correct;UserRegistrationInput
+ath003;Resending of the verification code did not succeed. Please report this error;UserRegistrationInput
+ath004;Email does not exist in our system.;RegistrationService
+ath005;Too many verification attempts. You will be able to request a new verification email in 15 minutes.;RegistrationService
+ath006;Verification code is incorrect.;RegistrationService
+ath007;Email does not exist in our system.;RegistrationService
+ath008;Login credentials not correct. Try again, please;UserLoginInput
+ath009;Password reset request is not valid.;UserLoginInput
+ath010;Password reset request is not correct.;UserLoginInput
+ath011;The password reset link is not correct.;UserLoginInput
+ath012;Update Account Failed. Entered data not correct.;UserProfilesInput
+ath013;Update Password Failed. Entered data not correct.;UserProfilesInput
+ath014;Update User Information Failed. Entered data not correct.;UserProfilesInput
+ath015;Something went wrong.;RegistrationService
+ath016;;LoginController
+
+

@@ -1,0 +1,166 @@
+@import url("https://fonts.googleapis.com/css2?family=Questrial:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap");
+
+:root {
+  /* fonts */
+  --font-quicksand:  "Quicksand", serif;
+  --font-questrial:  "Questrial", serif;
+}
+
+body {
+    font-family: var(--font-questrial) !important;
+}
+
+.page-content {
+    padding-top: 70px;
+}
+
+.footer {
+    background-color: #D5EBEE;
+    &__info {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+
+        &--logo {
+            width: 270px;
+        }
+
+        p {
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 400;
+            color: #6B7385;   
+        }
+    }
+
+    &__btn {
+        padding: 15px 30px;
+        border-radius: 100px;
+        background: #3D80B2 !important;
+        text-align: center;
+        color: #FFF;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+    }
+
+    &__list-menu {
+        margin: 0px !important;
+        li {
+           padding: 0px !important;
+           a {
+            color: #6B7385;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+           }
+        }
+    }
+
+    &__links {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+        padding: 10px 20px;
+        &--item {
+            color: #F7F6FB;
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            padding: 0px 10px;
+            &:not(:last-child) {
+                border-right: 2px solid #fff;
+            }
+
+            &:hover {
+                color: #fff !important;
+            }
+        }
+    }
+
+    &__content {
+        color: #F7F6FB;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+    }
+
+    .footer-bottom  {
+        background-color: #3D80B2;
+    }
+
+    .footer-title {
+        color: #192335;
+        font-size: 22px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+    }
+
+
+}
+
+@media only screen and (max-width: 600px) {
+    .footer-top {
+        padding: 0px 30px;
+    }
+
+    .footer__info {
+        padding: 0px;
+        margin-bottom: 30px;
+    }
+
+    .footer__content {
+        flex-wrap: wrap;
+        gap: 20px;
+        text-align: center !important;
+        justify-content: center !important;
+    }
+
+    .footer__links {
+        justify-content: center !important;
+        text-align: center !important;
+    }
+}
+
+@media (min-width: 1400px) {
+    .container-xxl, .container-xl, .container-lg, .container-md, .container-sm, .container {
+        max-width: 1440px !important;
+    }
+}
+
+.btn-lg {
+    font-size: 20px !important;
+    padding: 10px 30px;
+}
+
+.btn {
+    border-radius: 10px !important;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-primary {
+    background-color: var(--el-color-primary) !important;
+    border: 1px solid var(--el-color-primary)!important;
+    border-radius: 10px;
+    font-size: 16px;
+
+    &:hover {
+        background-color: #30668f !important;
+        border: 1px solid #30668f !important;
+    }
+}
+
+.form-control, .form-select {
+    border-color: #c2c3c5 !important;
+    border-radius: 10px !important;
+}
+

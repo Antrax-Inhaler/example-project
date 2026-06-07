@@ -1,0 +1,89 @@
+{
+  "compilerOptions": {
+    "outDir": "./public/js",
+    "noImplicitAny": false,
+    "lib": [
+      "esnext",
+      "es2020",
+      "es7",
+      "es6",
+      "es5",
+      "dom.iterable",
+      "dom",
+      "scripthost"
+    ],
+
+    "types": [
+      "node", "vite/client"
+    ],
+    "module": "esnext",
+    "target": "esnext",
+    "allowJs": true,
+    "sourceMap": true,
+    "strict": true,
+    "jsx": "preserve",
+    "jsxImportSource": "vue",
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "moduleResolution": "node",
+    "experimentalDecorators": false,
+    "emitDecoratorMetadata": false,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "removeComments": false,
+    "typeRoots": [
+      "./node_modules/@types/",
+      "./CommonJs/Typings/",
+      "./node_modules"
+    ],
+    "baseUrl": "./",
+    "paths": {
+      "#CommonJs/*": [
+        "Modules/CommonJs/*"
+      ],
+      "#Static/*": [
+        "Static/*"
+      ],
+      "#Icons/*": [
+        "Static/icons/*"
+      ],
+      "#Core/*": [
+        "Modules/CommonJs/App core/*"
+      ],
+      "#/*": [
+        "*"
+      ],
+      "#Store": [
+        "App/Store/index.ts"
+      ],
+      "#Modules/*": [
+        "Modules/*"
+      ],
+      "#Pages/*": [
+        "Modules/PublicPages/*"
+      ],
+      "#IoC/*": [
+        "App/IoC/*"
+      ],
+      "#Config/*": [
+        "Config/*"
+      ]
+    }
+
+  },
+  "include": [
+    "./**/*.ts",
+    "./**/*.vue",
+    "./**/*.tsx",
+    "./**/*.d.ts"
+  ],
+  "exclude": [
+    "public/*",
+    "dist/*",
+    "node_modules/*",
+  ],
+
+  "files": [
+    "shims-vue.d.ts"
+  ],
+}

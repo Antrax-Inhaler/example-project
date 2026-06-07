@@ -1,0 +1,3 @@
+[submodule "Generators"]
+	path = Generators
+	url = git@bitbucket.org:cyberma/scaffold-generators.git

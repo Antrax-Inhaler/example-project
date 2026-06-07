@@ -1,0 +1,2 @@
+export { createTableData } from './'
+

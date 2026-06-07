@@ -1,0 +1,11 @@
+Error Code - <%= exceptionAbbv %>;Error Text;Location
+<%= exceptionAbbv %>101;;
+<%= exceptionAbbv %>102;;
+<%= exceptionAbbv %>103;;
+<%= exceptionAbbv %>104;;
+<%= exceptionAbbv %>105;;
+<%= exceptionAbbv %>106;;
+<%= exceptionAbbv %>107;;
+<%= exceptionAbbv %>108;;
+<%= exceptionAbbv %>109;;
+<%= exceptionAbbv %>110;;

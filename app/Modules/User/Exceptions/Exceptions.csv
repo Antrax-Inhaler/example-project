@@ -1,0 +1,30 @@
+Error Code - usr;Error Text;Location
+usr101;User does not exist in our system;LoginService
+usr102;Password is incorrect;LoginService
+usr103;Account not yet verified;LoginService
+usr104;Email does not exist in our system;LoginService
+usr105;Email does not exist in our system;LoginService
+usr106;User does not exist or the token is invalid;LoginService
+usr107;Password reset token has expired.;LoginService
+usr108;Verification code is incorrect;LoginService
+usr109;Password reset link is incorrect.;LoginService
+usr110;Login unsuccessful, try again or contact our support.;LoginService
+usr111;Password reset is not valid.;LoginController
+usr112;Too many password reset attempts. Request a new verification email.;PasswordReset
+usr113;Password reset session is already completed.;PasswordReset
+usr114;A user with the entered email already exists.;UserMap
+usr115;A user with the entered phone number already exists.;UserMap
+usr116;Email is missing in the data model.;UserMap
+usr117;Password is missing in the data model.;UserMap
+usr118;Email is missing in the entered data.;UserMap
+usr119;Update User Failed. Entered data not correct.;UsersInput
+usr120;Add User Failed. Entered data not correct.;UsersInput
+usr121;Update User Billing Failed. Entered data not correct.;UsersBillingInput
+usr122;Add User Billing Failed. Entered data not correct.;UsersBillingInput
+usr123;Old password does not match.;UserProfilesController
+usr124;Registration failed. Terms not accepted.;UserRegistrationInput
+usr125;Role has not been set for this user.;User
+usr126;;
+usr127;;
+usr128;;
+usr129;;

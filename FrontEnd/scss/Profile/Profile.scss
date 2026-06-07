@@ -1,0 +1,24 @@
+// Google Font - Quicksand
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&display=swap');
+
+//Bootstrap variables
+$font-family-sans-serif: 'Quicksand', sans-serif;
+$table-border-width: 0;
+$link-decoration: none;
+
+@import '../Bootstrap 5/bootstrap public';
+@import './Customizations/Profile';
+
+
+@import '../Theme EduAdmin/Public/core';  // do we need this?
+@import '../Theme EduAdmin/Public/style profile';
+@import '../Theme EduAdmin/Public/color_skin/theme_primary';
+
+@import './Theme/materialdesignicons';
+
+@import '../../node_modules/element-plus/theme-chalk/src/base.scss';
+
+@import "../Page/user-layout.scss";
+@import "../Page/base.scss";
+
+@import "../Global/nav.scss";

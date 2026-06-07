@@ -1,0 +1,61 @@
+// fonts
+@import "./Theme/fonts";
+
+// Global
+$font-family-sans-serif: 'Quicksand', sans-serif;
+$body-color: #6c757d;
+$font-size-root: 15px;
+
+// Card
+$card-border-color: #e7eaed;
+$card-border-radius: 0.25rem;
+$card-border-width: 1px;
+$card-box-shadow: 0 0.75rem 6rem rgba(56, 65, 74, 0.03);
+$card-cap-padding-x: 1.5rem;
+$card-cap-padding-y: 1rem;
+$card-cap-bg: #fff;
+$card-group-margin: 12px;
+$card-img-overlay-padding: 1.25rem;
+
+// form and inputs
+$btn-border-radius: 0.15rem;
+$btn-padding-x: 0.9rem;
+$btn-padding-y: 0.45rem;
+$btn-line-height: 1.5;
+$btn-border-width: 1px;
+$btn-font-weight: 400;
+$btn-font-size: 1rem;
+$btn-box-shadow: 0 0 0;
+
+//table
+$table-color: #6c757d;
+$table-bg: transparent;
+$table-border-color: #edeff1;
+$table-accent-bg: transparent;
+$table-striped-color: #6c757d;
+$table-striped-bg: #f1f5f7;
+$table-active-color: #6c757d;
+$table-active-bg: rgba(0, 0, 0, 0.075);
+$table-hover-color: #6c757d;
+$table-hover-bg: #f5f8f9;
+$table-cell-padding-y: 0.85rem;
+$table-cell-padding-x: 0.85rem;
+
+
+// first default variables by BS 5
+@import "../Bootstrap 5/functions";
+@import "../Bootstrap 5/variables";
+@import "../Bootstrap 5/mixins";
+
+// Theme can overwrite BS variables
+@import "./Theme/variables";
+@import "./Theme/variables-custom";
+@import "./Theme/theme-config";
+
+// BS 5 defines CSS variables in :root and has to be called afterwards
+@import "../Bootstrap 5/bootstrap admin";
+
+// rest of the theme components
+@import '../Theme Minton/app-saas.scss';
+
+@import '../../node_modules/element-plus/theme-chalk/src/base.scss';
